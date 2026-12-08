@@ -1,0 +1,16 @@
+build/
+dist/
+third_party/
+models/*.onnx
+models/vocab.txt
+models/tokenizer_config.json
+!models/SHA256SUMS
+include/ceraa_embed/unicode_tables.hpp
+.venv/
+*.o
+*.a
+*.so
+*.sock
+*.log
+__pycache__/
+*.pyc
